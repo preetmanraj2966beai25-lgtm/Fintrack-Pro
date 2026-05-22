@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - FinTrack Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-nav="off" class="auth-page-register landing-body">
+    <div class="auth-box-register">
+        <h2>Create Account</h2>
+        <form id="reg-form">
+            <input type="text" id="username" placeholder="Username" required>
+            <span class="error-message" id="user-error"></span>
+            <input type="password" id="password" placeholder="Password (min 8 chars)" required>
+            <span class="error-message" id="pass-error"></span>
+            <input type="password" id="confirm-password" placeholder="Confirm password" required>
+            <span class="error-message" id="confirm-pass-error"></span>
+            <button type="submit">Register</button>
+        </form>
+        <div class="auth-switch">
+            <p>Have an account? <a href="login.html">Login</a> | <a href="index.html">Home</a></p>
+        </div>
+    </div>
+    <button type="button" id="theme-toggle-standalone" class="theme-toggle-standalone">Light / Dark</button>
+    <script src="theme.js"></script>
+    <script src="register.js"></script>
+</body>
+</html>
+

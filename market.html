@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market - FinTrack Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="page-market">
+    <div class="page-content">
+        <h2 style="margin-bottom:6px;">Live Market Watch</h2>
+        <p style="color:var(--muted);margin-bottom:20px;font-size:14px;">Click any asset for info or buy options</p>
+
+        <div class="card" style="margin-bottom:24px;">
+            <h2 style="margin-bottom:14px;">Top Assets - 24h Change</h2>
+            <canvas id="marketChart" height="10"></canvas>
+        </div>
+
+        <div id="market-grid" class="market-grid"></div>
+    </div>
+
+    <button id="ai-toggle-button">🤖</button>
+    <div id="ai-bot-window" class="bot-window hidden">
+        <div id="bot-header" class="bot-header">
+            <h4>Finance Assistant</h4>
+            <button id="close-bot-button">X</button>
+        </div>
+        
+        <div id="history"></div>
+
+        <div class="shortcut-container">
+            <button class="shortcut-btn" data-cmd="add expense ">+ Expense</button>
+            <button class="shortcut-btn" data-cmd="add income ">+ Income</button>
+            <button class="shortcut-btn" data-cmd="price ">Check Price</button>
+            <button class="shortcut-btn" data-cmd="balance">Balance</button>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="chat-input-field" placeholder="Type a command...">
+            <button id="send-chat">Send</button>
+        </div>
+    </div>
+
+    <script src="https://js.puter.com/v2/"></script>
+    <script src="nav.js"></script>
+    <script src="theme.js"></script>
+    <script src="bot.js"></script>
+    <script src="market.js"></script>
+</body>
+</html>
+

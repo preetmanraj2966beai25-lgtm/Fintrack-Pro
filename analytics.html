@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - FinTrack Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="page-analytics">
+    <div class="page-content">
+        <h2 style="margin-bottom:8px;">Full Analytics</h2>
+        <p style="color:var(--muted);margin-bottom:24px;font-size:14px;">Compare income, expenses, and categories across time</p>
+        
+        <div class="charts-grid">
+            <div class="card"><h3 style="margin-bottom:14px;">Monthly Trend</h3><canvas id="monthlyChart"></canvas></div>
+            <div class="card"><h3 style="margin-bottom:14px;">Yearly Totals</h3><canvas id="yearlyChart"></canvas></div>
+            <div class="card"><h3 style="margin-bottom:14px;">Last 7 Days (Daily)</h3><canvas id="dailyChart"></canvas></div>
+            <div class="card"><h3 style="margin-bottom:14px;">Expense by Category</h3><canvas id="categoryChart"></canvas></div>
+            <div class="card"><h3 style="margin-bottom:14px;">Overall Income vs Expense</h3><canvas id="overallChart"></canvas></div>
+            <div class="card"><h3 style="margin-bottom:14px;">Top Spending Categories</h3><canvas id="topCategoryChart"></canvas></div>
+        </div>
+
+        
+        <div class="charts-grid">
+            <div class="card">
+                <h3 style="margin-bottom:14px;">Financial Health</h3>
+                <div id="custom-health-chart" class="custom-chart-container"></div>
+            </div>
+            <div class="card">
+                <h3 style="margin-bottom:14px;">Income vs Expense</h3>
+                <div id="custom-overall-chart" class="custom-chart-container"></div>
+            </div>
+            <div class="card">
+                <h3 style="margin-bottom:14px;">Top Expenses</h3>
+                <div id="custom-category-chart" class="custom-chart-container"></div>
+            </div>
+        </div>
+    </div>
+    
+    <button id="ai-toggle-button">🤖</button>
+    <div id="ai-bot-window" class="bot-window hidden">
+        <div id="bot-header" class="bot-header"><h4>Finance Assistant</h4><button id="close-bot-button"></button></div>
+        <div id="history"></div>
+        <div class="quick-picks">
+            <button class="shortcut-btn" data-cmd="add expense ">+ Expense</button>
+            <button class="shortcut-btn" data-cmd="add income ">+ Income</button>
+            <button class="shortcut-btn" data-cmd="price ">Check Price</button>
+            <button class="shortcut-btn" data-cmd="balance">Balance</button>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chat-input-field" placeholder="Ask or add transactions...">
+            <button id="send-chat">Send</button>
+        </div>
+    </div>
+
+    <script src="https://js.puter.com/v2/"></script>
+    <script src="nav.js"></script>
+    <script src="theme.js"></script>
+    <script src="bot.js"></script>
+    <script src="analytics.js"></script>
+</body>
+</html>
